@@ -1,0 +1,150 @@
+generator client {
+  provider = "prisma-client-js"
+}
+
+datasource db {
+  provider = "mysql"
+  url      = env("DATABASE_URL")
+}
+
+model Sensor {
+  id            Int     @id @default(autoincrement())
+  id_sensor     Int     @unique
+  sensor_name   String
+  description   String?
+
+  data_current_nutrisi    Data_Current_Nutrisi?
+  data_current_ph         Data_Current_PH?
+  data_current_suhu       Data_Current_Suhu?
+  data_current_kelembaban Data_Current_Kelembaban?
+  data_current_amonia     Data_Current_Amonia?
+
+  sensor_data_nutrisi     Sensor_Data_Nutrisi[]
+  sensor_data_ph          Sensor_Data_PH[]
+  sensor_data_suhu        Sensor_Data_Suhu[]
+  sensor_data_kelembaban  Sensor_Data_Kelembaban[]
+  sensor_data_amonia      Sensor_Data_Amonia[]
+}
+
+model Data_Current_Nutrisi {
+  id         Int      @id @default(autoincrement())
+  nutrisi    Float
+  timestamp  DateTime @default(now())
+
+  id_sensor  Int      @unique
+  sensor     Sensor   @relation(fields: [id_sensor], references: [id_sensor])
+}
+
+model Data_Current_PH {
+  id         Int      @id @default(autoincrement())
+  ph         Float
+  timestamp  DateTime @default(now())
+
+  id_sensor  Int      @unique
+  sensor     Sensor   @relation(fields: [id_sensor], references: [id_sensor])
+}
+
+model Data_Current_Suhu {
+  id         Int      @id @default(autoincrement())
+  suhu       Float
+  timestamp  DateTime @default(now())
+
+  id_sensor  Int      @unique
+  sensor     Sensor   @relation(fields: [id_sensor], references: [id_sensor])
+}
+
+model Data_Current_Kelembaban {
+  id         Int      @id @default(autoincrement())
+  kelembaban Float
+  timestamp  DateTime @default(now())
+
+  id_sensor  Int      @unique
+  sensor     Sensor   @relation(fields: [id_sensor], references: [id_sensor])
+}
+
+model Data_Current_Amonia {
+  id         Int      @id @default(autoincrement())
+  amonia Float
+  timestamp  DateTime @default(now())
+
+  id_sensor  Int      @unique
+  sensor     Sensor   @relation(fields: [id_sensor], references: [id_sensor])
+}
+
+
+model Sensor_Data_Nutrisi {
+  id         Int      @id @default(autoincrement())
+  nutrisi    Float
+  timestamp  DateTime @default(now())
+
+  id_sensor  Int
+  sensor     Sensor   @relation(fields: [id_sensor], references: [id_sensor])
+
+  @@index([id_sensor])
+  @@index([timestamp])
+}
+
+model Sensor_Data_PH {
+  id         Int      @id @default(autoincrement())
+  ph         Float
+  timestamp  DateTime @default(now())
+
+  id_sensor  Int
+  sensor     Sensor   @relation(fields: [id_sensor], references: [id_sensor])
+
+  @@index([id_sensor])
+  @@index([timestamp])
+}
+
+model Sensor_Data_Suhu {
+  id         Int      @id @default(autoincrement())
+  suhu       Float
+  timestamp  DateTime @default(now())
+
+  id_sensor  Int
+  sensor     Sensor   @relation(fields: [id_sensor], references: [id_sensor])
+
+  @@index([id_sensor])
+  @@index([timestamp])
+}
+
+model Sensor_Data_Kelembaban {
+  id          Int      @id @default(autoincrement())
+  kelembaban  Float
+  timestamp   DateTime @default(now())
+
+  id_sensor   Int
+  sensor      Sensor   @relation(fields: [id_sensor], references: [id_sensor])
+
+  @@index([id_sensor])
+  @@index([timestamp])
+}
+
+model Sensor_Data_Amonia {
+  id          Int      @id @default(autoincrement())
+  amonia      Float
+  timestamp   DateTime @default(now())
+
+  id_sensor   Int
+  sensor      Sensor   @relation(fields: [id_sensor], references: [id_sensor])
+
+  @@index([id_sensor])
+  @@index([timestamp])
+}
+
+model Pakan_System {
+  id    Int  @id @default(autoincrement())
+  stat  Int
+}
+
+model Penyiraman_System {
+  id    Int  @id @default(autoincrement())
+  stat  Int
+}
+
+model FeedSchedule {
+  id     Int     @id @default(autoincrement())
+  pagi   Json
+  siang  Json
+  malam  Json
+}

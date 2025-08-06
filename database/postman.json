@@ -1,0 +1,1011 @@
+{
+  "info": {
+    "name": "Sensor API Collection",
+    "schema": "https://schema.getpostman.com/json/collection/v2.1.0/collection.json"
+  },
+  "item": [
+    {
+      "name": "Sensor Master",
+      "item": [
+        {
+          "name": "Create Sensor",
+          "request": {
+            "method": "POST",
+            "header": [
+              {
+                "key": "Content-Type",
+                "value": "application/json"
+              }
+            ],
+            "url": {
+              "raw": "{{link}}/api/sensor/create",
+              "host": [
+                "{{link}}"
+              ],
+              "path": [
+                "api",
+                "sensor",
+                "create"
+              ]
+            },
+            "body": {
+              "mode": "raw",
+              "raw": "{\n  \"id_sensor\": 101,\n  \"sensor_name\": \"ph\",\n  \"description\": \"Sensor pH\"\n}"
+            }
+          }
+        },
+        {
+          "name": "List Sensors",
+          "request": {
+            "method": "GET",
+            "header": [],
+            "url": {
+              "raw": "{{link}}/api/sensor/list",
+              "host": [
+                "{{link}}"
+              ],
+              "path": [
+                "api",
+                "sensor",
+                "list"
+              ]
+            }
+          }
+        },
+        {
+          "name": "Update Sensor",
+          "request": {
+            "method": "PUT",
+            "header": [
+              {
+                "key": "Content-Type",
+                "value": "application/json"
+              }
+            ],
+            "url": {
+              "raw": "{{link}}/api/sensor/update",
+              "host": [
+                "{{link}}"
+              ],
+              "path": [
+                "api",
+                "sensor",
+                "update"
+              ]
+            },
+            "body": {
+              "mode": "raw",
+              "raw": "{\n  \"id_sensor\": 101,\n  \"sensor_name\": \"ph\",\n  \"description\": \"Updated Sensor pH\"\n}"
+            }
+          }
+        },
+        {
+          "name": "Delete Sensor",
+          "request": {
+            "method": "DELETE",
+            "header": [],
+            "url": {
+              "raw": "{{link}}/api/sensor/delete/101",
+              "host": [
+                "{{link}}"
+              ],
+              "path": [
+                "api",
+                "sensor",
+                "delete",
+                "101"
+              ]
+            }
+          }
+        }
+      ]
+    },
+    {
+      "name": "Current Sensor",
+      "item": [
+        {
+          "name": "PH - Update Current",
+          "request": {
+            "method": "PUT",
+            "header": [
+              {
+                "key": "Content-Type",
+                "value": "application/json"
+              }
+            ],
+            "url": {
+              "raw": "{{link}}/api/value/ph/update",
+              "host": [
+                "{{link}}"
+              ],
+              "path": [
+                "api",
+                "value",
+                "ph",
+                "update"
+              ]
+            },
+            "body": {
+              "mode": "raw",
+              "raw": "{\n  \"id_sensor\": 101,\n  \"ph\": 30.0\n}"
+            }
+          }
+        },
+        {
+          "name": "PH - Get All",
+          "request": {
+            "method": "GET",
+            "header": [],
+            "url": {
+              "raw": "{{link}}/api/value/ph",
+              "host": [
+                "{{link}}"
+              ],
+              "path": [
+                "api",
+                "value",
+                "ph"
+              ]
+            }
+          }
+        },
+        {
+          "name": "PH - Get by ID",
+          "request": {
+            "method": "GET",
+            "header": [],
+            "url": {
+              "raw": "{{link}}/api/value/ph/101",
+              "host": [
+                "{{link}}"
+              ],
+              "path": [
+                "api",
+                "value",
+                "ph",
+                "101"
+              ]
+            }
+          }
+        },
+        {
+          "name": "PH - Delete",
+          "request": {
+            "method": "DELETE",
+            "header": [],
+            "url": {
+              "raw": "{{link}}/api/value/ph/101",
+              "host": [
+                "{{link}}"
+              ],
+              "path": [
+                "api",
+                "value",
+                "ph",
+                "101"
+              ]
+            }
+          }
+        },
+        {
+          "name": "SUHU - Update Current",
+          "request": {
+            "method": "PUT",
+            "header": [
+              {
+                "key": "Content-Type",
+                "value": "application/json"
+              }
+            ],
+            "url": {
+              "raw": "{{link}}/api/value/suhu/update",
+              "host": [
+                "{{link}}"
+              ],
+              "path": [
+                "api",
+                "value",
+                "suhu",
+                "update"
+              ]
+            },
+            "body": {
+              "mode": "raw",
+              "raw": "{\n  \"id_sensor\": 101,\n  \"suhu\": 30.0\n}"
+            }
+          }
+        },
+        {
+          "name": "SUHU - Get All",
+          "request": {
+            "method": "GET",
+            "header": [],
+            "url": {
+              "raw": "{{link}}/api/value/suhu",
+              "host": [
+                "{{link}}"
+              ],
+              "path": [
+                "api",
+                "value",
+                "suhu"
+              ]
+            }
+          }
+        },
+        {
+          "name": "SUHU - Get by ID",
+          "request": {
+            "method": "GET",
+            "header": [],
+            "url": {
+              "raw": "{{link}}/api/value/suhu/101",
+              "host": [
+                "{{link}}"
+              ],
+              "path": [
+                "api",
+                "value",
+                "suhu",
+                "101"
+              ]
+            }
+          }
+        },
+        {
+          "name": "SUHU - Delete",
+          "request": {
+            "method": "DELETE",
+            "header": [],
+            "url": {
+              "raw": "{{link}}/api/value/suhu/101",
+              "host": [
+                "{{link}}"
+              ],
+              "path": [
+                "api",
+                "value",
+                "suhu",
+                "101"
+              ]
+            }
+          }
+        },
+        {
+          "name": "KELEMBABAN - Update Current",
+          "request": {
+            "method": "PUT",
+            "header": [
+              {
+                "key": "Content-Type",
+                "value": "application/json"
+              }
+            ],
+            "url": {
+              "raw": "{{link}}/api/value/kelembaban/update",
+              "host": [
+                "{{link}}"
+              ],
+              "path": [
+                "api",
+                "value",
+                "kelembaban",
+                "update"
+              ]
+            },
+            "body": {
+              "mode": "raw",
+              "raw": "{\n  \"id_sensor\": 101,\n  \"kelembaban\": 30.0\n}"
+            }
+          }
+        },
+        {
+          "name": "KELEMBABAN - Get All",
+          "request": {
+            "method": "GET",
+            "header": [],
+            "url": {
+              "raw": "{{link}}/api/value/kelembaban",
+              "host": [
+                "{{link}}"
+              ],
+              "path": [
+                "api",
+                "value",
+                "kelembaban"
+              ]
+            }
+          }
+        },
+        {
+          "name": "KELEMBABAN - Get by ID",
+          "request": {
+            "method": "GET",
+            "header": [],
+            "url": {
+              "raw": "{{link}}/api/value/kelembaban/101",
+              "host": [
+                "{{link}}"
+              ],
+              "path": [
+                "api",
+                "value",
+                "kelembaban",
+                "101"
+              ]
+            }
+          }
+        },
+        {
+          "name": "KELEMBABAN - Delete",
+          "request": {
+            "method": "DELETE",
+            "header": [],
+            "url": {
+              "raw": "{{link}}/api/value/kelembaban/101",
+              "host": [
+                "{{link}}"
+              ],
+              "path": [
+                "api",
+                "value",
+                "kelembaban",
+                "101"
+              ]
+            }
+          }
+        },
+        {
+          "name": "NUTRISI - Update Current",
+          "request": {
+            "method": "PUT",
+            "header": [
+              {
+                "key": "Content-Type",
+                "value": "application/json"
+              }
+            ],
+            "url": {
+              "raw": "{{link}}/api/value/nutrisi/update",
+              "host": [
+                "{{link}}"
+              ],
+              "path": [
+                "api",
+                "value",
+                "nutrisi",
+                "update"
+              ]
+            },
+            "body": {
+              "mode": "raw",
+              "raw": "{\n  \"id_sensor\": 101,\n  \"nutrisi\": 30.0\n}"
+            }
+          }
+        },
+        {
+          "name": "NUTRISI - Get All",
+          "request": {
+            "method": "GET",
+            "header": [],
+            "url": {
+              "raw": "{{link}}/api/value/nutrisi",
+              "host": [
+                "{{link}}"
+              ],
+              "path": [
+                "api",
+                "value",
+                "nutrisi"
+              ]
+            }
+          }
+        },
+        {
+          "name": "NUTRISI - Get by ID",
+          "request": {
+            "method": "GET",
+            "header": [],
+            "url": {
+              "raw": "{{link}}/api/value/nutrisi/101",
+              "host": [
+                "{{link}}"
+              ],
+              "path": [
+                "api",
+                "value",
+                "nutrisi",
+                "101"
+              ]
+            }
+          }
+        },
+        {
+          "name": "NUTRISI - Delete",
+          "request": {
+            "method": "DELETE",
+            "header": [],
+            "url": {
+              "raw": "{{link}}/api/value/nutrisi/101",
+              "host": [
+                "{{link}}"
+              ],
+              "path": [
+                "api",
+                "value",
+                "nutrisi",
+                "101"
+              ]
+            }
+          }
+        }
+      ]
+    },
+    {
+      "name": "Data Sensor (History)",
+      "item": [
+        {
+          "name": "PH - Add History",
+          "request": {
+            "method": "POST",
+            "header": [
+              {
+                "key": "Content-Type",
+                "value": "application/json"
+              }
+            ],
+            "url": {
+              "raw": "{{link}}/api/data/ph/add",
+              "host": [
+                "{{link}}"
+              ],
+              "path": [
+                "api",
+                "data",
+                "ph",
+                "add"
+              ]
+            },
+            "body": {
+              "mode": "raw",
+              "raw": "{\n  \"id_sensor\": 101,\n  \"ph\": 28.5\n}"
+            }
+          }
+        },
+        {
+          "name": "PH - Get All History by ID",
+          "request": {
+            "method": "GET",
+            "header": [],
+            "url": {
+              "raw": "{{link}}/api/data/ph/alldata/101",
+              "host": [
+                "{{link}}"
+              ],
+              "path": [
+                "api",
+                "data",
+                "ph",
+                "alldata",
+                "101"
+              ]
+            }
+          }
+        },
+        {
+          "name": "PH - Delete All History by ID",
+          "request": {
+            "method": "DELETE",
+            "header": [],
+            "url": {
+              "raw": "{{link}}/api/data/ph/destroy/101",
+              "host": [
+                "{{link}}"
+              ],
+              "path": [
+                "api",
+                "data",
+                "ph",
+                "destroy",
+                "101"
+              ]
+            }
+          }
+        },
+        {
+          "name": "SUHU - Add History",
+          "request": {
+            "method": "POST",
+            "header": [
+              {
+                "key": "Content-Type",
+                "value": "application/json"
+              }
+            ],
+            "url": {
+              "raw": "{{link}}/api/data/suhu/add",
+              "host": [
+                "{{link}}"
+              ],
+              "path": [
+                "api",
+                "data",
+                "suhu",
+                "add"
+              ]
+            },
+            "body": {
+              "mode": "raw",
+              "raw": "{\n  \"id_sensor\": 101,\n  \"suhu\": 28.5\n}"
+            }
+          }
+        },
+        {
+          "name": "SUHU - Get All History by ID",
+          "request": {
+            "method": "GET",
+            "header": [],
+            "url": {
+              "raw": "{{link}}/api/data/suhu/alldata/101",
+              "host": [
+                "{{link}}"
+              ],
+              "path": [
+                "api",
+                "data",
+                "suhu",
+                "alldata",
+                "101"
+              ]
+            }
+          }
+        },
+        {
+          "name": "SUHU - Delete All History by ID",
+          "request": {
+            "method": "DELETE",
+            "header": [],
+            "url": {
+              "raw": "{{link}}/api/data/suhu/destroy/101",
+              "host": [
+                "{{link}}"
+              ],
+              "path": [
+                "api",
+                "data",
+                "suhu",
+                "destroy",
+                "101"
+              ]
+            }
+          }
+        },
+        {
+          "name": "KELEMBABAN - Add History",
+          "request": {
+            "method": "POST",
+            "header": [
+              {
+                "key": "Content-Type",
+                "value": "application/json"
+              }
+            ],
+            "url": {
+              "raw": "{{link}}/api/data/kelembaban/add",
+              "host": [
+                "{{link}}"
+              ],
+              "path": [
+                "api",
+                "data",
+                "kelembaban",
+                "add"
+              ]
+            },
+            "body": {
+              "mode": "raw",
+              "raw": "{\n  \"id_sensor\": 101,\n  \"kelembaban\": 28.5\n}"
+            }
+          }
+        },
+        {
+          "name": "KELEMBABAN - Get All History by ID",
+          "request": {
+            "method": "GET",
+            "header": [],
+            "url": {
+              "raw": "{{link}}/api/data/kelembaban/alldata/101",
+              "host": [
+                "{{link}}"
+              ],
+              "path": [
+                "api",
+                "data",
+                "kelembaban",
+                "alldata",
+                "101"
+              ]
+            }
+          }
+        },
+        {
+          "name": "KELEMBABAN - Delete All History by ID",
+          "request": {
+            "method": "DELETE",
+            "header": [],
+            "url": {
+              "raw": "{{link}}/api/data/kelembaban/destroy/101",
+              "host": [
+                "{{link}}"
+              ],
+              "path": [
+                "api",
+                "data",
+                "kelembaban",
+                "destroy",
+                "101"
+              ]
+            }
+          }
+        },
+        {
+          "name": "NUTRISI - Add History",
+          "request": {
+            "method": "POST",
+            "header": [
+              {
+                "key": "Content-Type",
+                "value": "application/json"
+              }
+            ],
+            "url": {
+              "raw": "{{link}}/api/data/nutrisi/add",
+              "host": [
+                "{{link}}"
+              ],
+              "path": [
+                "api",
+                "data",
+                "nutrisi",
+                "add"
+              ]
+            },
+            "body": {
+              "mode": "raw",
+              "raw": "{\n  \"id_sensor\": 101,\n  \"nutrisi\": 28.5\n}"
+            }
+          }
+        },
+        {
+          "name": "NUTRISI - Get All History by ID",
+          "request": {
+            "method": "GET",
+            "header": [],
+            "url": {
+              "raw": "{{link}}/api/data/nutrisi/alldata/101",
+              "host": [
+                "{{link}}"
+              ],
+              "path": [
+                "api",
+                "data",
+                "nutrisi",
+                "alldata",
+                "101"
+              ]
+            }
+          }
+        },
+        {
+          "name": "NUTRISI - Delete All History by ID",
+          "request": {
+            "method": "DELETE",
+            "header": [],
+            "url": {
+              "raw": "{{link}}/api/data/nutrisi/destroy/101",
+              "host": [
+                "{{link}}"
+              ],
+              "path": [
+                "api",
+                "data",
+                "nutrisi",
+                "destroy",
+                "101"
+              ]
+            }
+          }
+        }
+      ]
+    },
+    {
+      "name": "Pakan System",
+      "item": [
+        {
+          "name": "Create Pakan Status",
+          "request": {
+            "method": "POST",
+            "header": [
+              {
+                "key": "Content-Type",
+                "value": "application/json"
+              }
+            ],
+            "url": {
+              "raw": "{{link}}/api/pakan/create",
+              "host": [
+                "{{link}}"
+              ],
+              "path": [
+                "api",
+                "pakan",
+                "create"
+              ]
+            },
+            "body": {
+              "mode": "raw",
+              "raw": "{\n  \"stat\": 1\n}",
+              "options": {
+                "raw": {
+                  "language": "json"
+                }
+              }
+            }
+          }
+        },
+        {
+          "name": "Update Pakan Status",
+          "request": {
+            "method": "PUT",
+            "header": [
+              {
+                "key": "Content-Type",
+                "value": "application/json"
+              }
+            ],
+            "url": {
+              "raw": "{{link}}/api/pakan/update",
+              "host": [
+                "{{link}}"
+              ],
+              "path": [
+                "api",
+                "pakan",
+                "update"
+              ]
+            },
+            "body": {
+              "mode": "raw",
+              "raw": "{\n  \"id\": 1,\n  \"stat\": 0\n}",
+              "options": {
+                "raw": {
+                  "language": "json"
+                }
+              }
+            }
+          }
+        },
+        {
+          "name": "Get Pakan Status",
+          "request": {
+            "method": "GET",
+            "header": [],
+            "url": {
+              "raw": "{{link}}/api/pakan/get",
+              "host": [
+                "{{link}}"
+              ],
+              "path": [
+                "api",
+                "pakan",
+                "get"
+              ]
+            }
+          }
+        }
+        
+      ]
+    },
+     {
+      "name": "Penyiraman System",
+      "item": [
+        {
+          "name": "Create Penyiraman Status",
+          "request": {
+            "method": "POST",
+            "header": [
+              {
+                "key": "Content-Type",
+                "value": "application/json"
+              }
+            ],
+            "url": {
+              "raw": "{{link}}/api/siram/create",
+              "host": [
+                "{{link}}"
+              ],
+              "path": [
+                "api",
+                "siram",
+                "create"
+              ]
+            },
+            "body": {
+              "mode": "raw",
+              "raw": "{\n  \"stat\": 1\n}",
+              "options": {
+                "raw": {
+                  "language": "json"
+                }
+              }
+            }
+          }
+        },
+        {
+          "name": "Update Penyiraman Status",
+          "request": {
+            "method": "PUT",
+            "header": [
+              {
+                "key": "Content-Type",
+                "value": "application/json"
+              }
+            ],
+            "url": {
+              "raw": "{{link}}/api/siram/update",
+              "host": [
+                "{{link}}"
+              ],
+              "path": [
+                "api",
+                "siram",
+                "update"
+              ]
+            },
+            "body": {
+              "mode": "raw",
+              "raw": "{\n  \"id\": 1,\n  \"stat\": 0\n}",
+              "options": {
+                "raw": {
+                  "language": "json"
+                }
+              }
+            }
+          }
+        },
+        {
+          "name": "Get Penyiraman Status",
+          "request": {
+            "method": "GET",
+            "header": [],
+            "url": {
+              "raw": "{{link}}/api/siram/get",
+              "host": [
+                "{{link}}"
+              ],
+              "path": [
+                "api",
+                "siram",
+                "get"
+              ]
+            }
+          }
+        }
+      ]
+    },
+    {
+    "name": "Feed Schedule",
+     "item": [
+   {
+      "name": "Get Semua Jadwal Pakan",
+      "request": {
+        "method": "GET",
+        "header": [],
+        "url": {
+          "raw": "{{link}}/api/schedule/get",
+          "host": ["{{link}}"],
+          "path": ["api", "schedule", "get"]
+        }
+      }
+    },
+    {
+      "name": "Get Jadwal Pakan by ID",
+      "request": {
+        "method": "GET",
+        "header": [],
+        "url": {
+          "raw": "{{link}}/api/schedule/get/1",
+          "host": ["{{link}}"],
+          "path": ["api", "schedule", "get", "1"]
+        }
+      }
+    },
+    {
+      "name": "Update Jadwal Pakan (Slot: Pagi)",
+      "request": {
+        "method": "PUT",
+        "header": [
+          {
+            "key": "Content-Type",
+            "value": "application/json"
+          }
+        ],
+        "body": {
+          "mode": "raw",
+          "raw": "{\n  \"slot\": \"pagi\",\n  \"jam\": \"06:30\",\n  \"hari\": \"Senin,Selasa,Rabu\",\n  \"tanggal\": \"2025-07-20,2025-07-21\",\n  \"durasi\": 5,\n  \"status\": true\n}"
+        },
+        "url": {
+          "raw": "{{link}}/api/schedule/update/1",
+          "host": ["{{link}}"],
+          "path": ["api", "schedule", "update", "1"]
+        }
+      }
+    },
+    {
+      "name": "Update Jadwal Pakan (Slot: Siang)",
+      "request": {
+        "method": "PUT",
+        "header": [
+          {
+            "key": "Content-Type",
+            "value": "application/json"
+          }
+        ],
+        "body": {
+          "mode": "raw",
+          "raw": "{\n  \"slot\": \"siang\",\n  \"jam\": \"12:00\",\n  \"hari\": \"Selasa,Kamis\",\n  \"tanggal\": \"2025-07-22,2025-07-24\",\n  \"durasi\": 4,\n  \"status\": true\n}"
+        },
+        "url": {
+          "raw": "{{link}}/api/schedule/update/1",
+          "host": ["{{link}}"],
+          "path": ["api", "schedule", "update", "1"]
+        }
+      }
+    },
+    {
+      "name": "Update Jadwal Pakan (Slot: Malam)",
+      "request": {
+        "method": "PUT",
+        "header": [
+          {
+            "key": "Content-Type",
+            "value": "application/json"
+          }
+        ],
+        "body": {
+          "mode": "raw",
+          "raw": "{\n  \"slot\": \"malam\",\n  \"jam\": \"19:00\",\n  \"hari\": \"Senin,Jumat\",\n  \"tanggal\": \"2025-07-25,2025-07-26\",\n  \"durasi\": 3,\n  \"status\": false\n}"
+        },
+        "url": {
+          "raw": "{{link}}/api/schedule/update/1",
+          "host": ["{{link}}"],
+          "path": ["api", "schedule", "update", "1"]
+        }
+      }
+    },
+    {
+      "name": "Create Initial Jadwal Pakan",
+      "request": {
+        "method": "POST",
+        "header": [
+          {
+            "key": "Content-Type",
+            "value": "application/json"
+          }
+        ],
+        "body": {
+          "mode": "raw",
+          "raw": "{\n  \"create\": true\n}"
+        },
+        "url": {
+          "raw": "{{link}}/api/schedule/create",
+          "host": ["{{link}}"],
+          "path": ["api", "schedule", "create"]
+        }
+      }
+    }
+  ]
+}
+  ]
+}
+
